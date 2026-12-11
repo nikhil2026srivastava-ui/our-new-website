@@ -1,0 +1,421 @@
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #232f28;
+    background: #f8faf5;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+.logo {
+    color: #183D32;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    color: #354c3b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar nav a:hover {
+    color: #d12828;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 1000px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    object-position: center bottom;
+
+   background:
+    linear-gradient(90deg, #064911, #16181720),
+    url("images/kcg1.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #ec3030;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.hero .tagline {
+    color: #213910;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #367a49;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #245b38;
+    transform: translateY(-2px);
+}
+
+/* COMMON SECTION */
+
+.plants-section,
+.care {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.about h2,
+.contact h2 {
+    font-size: 36px;
+    color: #245b38;
+    margin-bottom: 12px;
+}
+
+/* FILTER BUTTONS */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    border: 1px solid #367a49;
+    background: white;
+    color: #367a49;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #367a49;
+    color: white;
+}
+
+/* PLANT CARDS */
+
+.plant-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.plant-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+    transition: 0.3s;
+}
+
+.plant-card:hover {
+    transform: translateY(-6px);
+}
+
+.plant-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.plant-info {
+    padding: 18px;
+}
+
+.plant-info h3 {
+    color: #245b38;
+    margin-bottom: 8px;
+}
+
+.plant-info h4 {
+    color: #367a49;
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.card-btn {
+    display: inline-block;
+    padding: 9px 15px;
+    background: #eaf3e8;
+    color: #245b38;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 80px 12%;
+    background: #eaf3e8;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* CARE */
+
+.care-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.care-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px #00000008;
+}
+
+.care-card h3 {
+    color: #367a49;
+    margin-bottom: 12px;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f0f5eb;
+}
+
+.contact p {
+    margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #173c27;
+    color: white;
+}
+
+footer p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .plant-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .plant-container,
+    .care-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2,
+    .about h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+
+}
+.images1{
+    width: 100px;
+    height: 100px;
+}
+
+
+/* about sections */
+
+.projects {
+    padding: 40px;
+    background-color: #f5f8f2;
+}
+
+.projects h2 {
+    color: #245c35;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.projects ul {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+.projects li {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+
+/*logo */
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: bold;
+    color: #245c35;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+
+
+/*certificates */
+
+
+.certificate-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.certificate-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+
+
+.certificates {
+    text-align: center;
+    padding: 40px;
+}
+
+
+
+
+
+
+
+
+
+.video-section {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f0f7ed;
+}
+
+.video-section h2 {
+  color: #245c32;
+  margin-bottom: 20px;
+}
+
+.video-section video {
+  width: 80%;
+  max-width: 900px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
